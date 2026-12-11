@@ -28,7 +28,7 @@ To detect store-specific zones (*Cashier* and *Fitting Room*), a custom **YOLOv7
 
 | YOLOv7 Hyperparameter Tuning | F1-Score Evaluation Curve |
 | :---: | :---: |
-| ![Hyperparameters](hyperparameters.jpg) | ![F1 Curve](f1_curve.jpg) |
+| <img src="./hyperparameters.jpg" width="400"> | <img src="./f1_curve.jpg" width="400"> |
 
 ---
 
@@ -60,13 +60,13 @@ To detect store-specific zones (*Cashier* and *Fitting Room*), a custom **YOLOv7
 
 | Login Screen | Admin Home & Real-Time Camera |
 | :---: | :---: |
-| ![Login Screen](login.jpg) | ![Admin Home](admin_home.jpg) |
+| <img src="./login.jpg" width="400"> | <img src="./admin_home.jpg" width="400"> |
 
 ### 2. Employee Management & Performance Analytics
 
 | Employees Data Table | Performance Points & Statistics |
 | :---: | :---: |
-| ![Employees Table](employees_table.jpg) | ![Statistics](statistics.jpg) |
+| <img src="./employees_table.jpg" width="400"> | <img src="./statistics.jpg" width="400"> |
 
 ---
 
@@ -76,5 +76,3 @@ To detect store-specific zones (*Cashier* and *Fitting Room*), a custom **YOLOv7
 
 ---
 🎓 **Graduation Project** — Prepared by **Haidar Wannous** | **Al-Sham Private University** (2025)
-
-
